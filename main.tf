@@ -72,7 +72,7 @@ resource "aws_db_instance" "test" {
   db_name           = "mydb"
 
   # Security
-  publicly_accessible = true
+  publicly_accessible = false
   storage_encrypted   = true
   kms_key_id          = var.kms_key_arn
   deletion_protection = true
